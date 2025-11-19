@@ -1,0 +1,55 @@
+.home-page {
+  padding: 2rem;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.welcome-message {
+  font-size: 1.2em;
+  margin-bottom: 3rem;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.navigation-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.nav-button {
+  min-width: 250px;
+  padding: 1.2em 2em;
+  font-size: 1.1em;
+  font-weight: 600;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+.study-button:hover {
+  background-color: #4CAF50;
+  border-color: #4CAF50;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(76, 175, 80, 0.3);
+}
+
+.quiz-button:hover {
+  background-color: #2196F3;
+  border-color: #2196F3;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(33, 150, 243, 0.3);
+}
+
+.stats-button:hover {
+  background-color: #FF9800;
+  border-color: #FF9800;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(255, 152, 0, 0.3);
+}
+
+@media (prefers-color-scheme: light) {
+  .welcome-message {
+    color: rgba(0, 0, 0, 0.7);
+  }
+}
+
